@@ -48,7 +48,7 @@
 - **[LedgerHand](https://ledgerhand.com)** — Hosted MCP server that lets accounting firms' AI assistants run reports and enter bills in clients' QuickBooks Online companies. `Paid`
 - **[Puzzle](https://puzzle.io/pricing)** — AI-powered accounting platform for startups that automates transaction categorization, reconciliations, and month-end close. `Paid`
 - **[QuickBooks](https://quickbooks.intuit.com/pricing/)** — Intuit's small-business accounting software with AI agents that automate bookkeeping, bill pay, invoicing, and payroll. `Paid`
-- **[QuickSinq](https://quicksinq.com/)** — Helps small businesses turn PayPal sales and fees into reviewed Wave entries, with AI-assisted account suggestions and separate fee tracking. `Paid`
+- **[QuickSinq](https://quicksinq.com/)** — Review PayPal Business sales and fees before posting to Wave, with AI account suggestions. Requires a separately billed Wave Pro or Wave Advisor plan. `Paid`
 - **[Truewind](https://www.truewind.ai/product/ai-bookkeeping)** — AI bookkeeping co-pilot for accounting firms that auto-codes transactions, reconciles accounts, and drafts close workpapers. `Paid (enterprise/custom pricing)`
 - **[Xero](https://www.xero.com/us/pricing/)** — Cloud accounting software for small businesses with AI-assisted bank reconciliation, invoicing, and expense tracking. `Paid`
 - **[Zeni](https://www.zeni.ai/pricing)** — AI-driven bookkeeping platform for startups that automates transaction categorization, bill pay, and financial reporting. `Paid`
